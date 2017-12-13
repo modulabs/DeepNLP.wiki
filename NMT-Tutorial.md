@@ -21,3 +21,9 @@ YAML 방식으로 환경설정이 되 있음
 
 기본 데이터를 다운 받되, 시간이 오래 걸리니, Toy 데이터를 받자
 Toy Data에서 Train step 숫자를 증가시켜, TF board에서 변화를 확인하자
+
+Python 3 Version 추천
+
+Tutorial의 Training 이후로 설명
+
+***
