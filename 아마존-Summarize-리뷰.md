@@ -1,4 +1,4 @@
-[Amazon Review Summarization Link](https://towardsdatascience.com/text-summarization-with-amazon-reviews-41801c2210b)
+[Link : Amazon Review Summarization](https://towardsdatascience.com/text-summarization-with-amazon-reviews-41801c2210b)
 
 ## 12/13 이병탁님
 
@@ -40,4 +40,3 @@ Inference
 Attention
 * BahdanauAttention
   * Fully Connected layer에서 비선형성을 주듯이 weight를 곱하고 b를 더한 뒤 tanh를 통과시킨다.
-
