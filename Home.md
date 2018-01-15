@@ -8,6 +8,10 @@ https://github.com/spro/practical-pytorch
 
 https://github.com/j-min/DL-for-Chatbot
 
+Seq2seq
+
+https://github.com/eladhoffer/seq2seq.pytorch
+
 Chatbot
 
 https://github.com/ywk991112/pytorch-chatbot
