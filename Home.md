@@ -16,6 +16,11 @@ Seq2seq
 
 https://github.com/eladhoffer/seq2seq.pytorch
 
+Conv Seq2seq
+
+Not completed yet: https://github.com/eladhoffer/seq2seq.pytorch
+
+Official Blog: https://github.com/facebookresearch/fairseq-py
 
 
 Chatbot
